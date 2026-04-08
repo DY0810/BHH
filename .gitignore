@@ -1,0 +1,49 @@
+# Xcode
+*.xcodeproj/xcuserdata/
+*.xcworkspace/xcuserdata/
+DerivedData/
+build/
+*.pbxuser
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# Swift Package Manager
+.build/
+.swiftpm/
+
+# CocoaPods
+Pods/
+
+# Misc
+.DS_Store
+*.swp
+*~
+xcuserdata/
+
+# Environment
+.env
+.env.local
+
+# Supabase config with keys
+BHH/Config/Supabase.xcconfig
+
+# Local secrets (credentials, API keys)
+BHH/Config/Secrets.swift
+
+# Backend
+backend/.env
+backend/api-gateway/node_modules/
+backend/api-gateway/dist/
+
+# Supabase CLI local state
+supabase/.temp/
+supabase/.branches/
+supabase/logs/
+
+# Claude Code local state (repo root only)
+/.claude/
