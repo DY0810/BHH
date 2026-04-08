@@ -427,4 +427,4 @@ Execute phases **sequentially**. Each phase builds on the previous. Within each 
 | 7 | Phase 6 | Profile, social, polish |
 | 8 | Phase 7 | Testing + App Store |
 
-Phases 3 and 4 can run **in parallel** after Phase 2 is complete.
+Phases 3 and 4 can run **in parallel** after Phase 2 is  complete.
